@@ -109,3 +109,7 @@ The defaults of `scripts/register_best_model.py` (experiment `rakuten-evaluation
 ## Dependencies
 
 Root `uv.lock` covers the workspace; each service and test package has a `pylock.toml` exported from it, which is what its Docker image installs. Commit both. Exception: the `train_model` image installs `mlflow<3` separately in its Dockerfile, while the root project uses `mlflow>=3.8.1`.
+
+## README.md
+
+See @README.md for the project overview.
